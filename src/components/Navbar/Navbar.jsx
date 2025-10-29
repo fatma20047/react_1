@@ -1,4 +1,4 @@
-import style from './navbar.module.css'
+import style from './Navbar.module.css'
 import userImg from './../../assets/img/avataaars.svg'
 function Navbar(){
 return<>
